@@ -9,7 +9,7 @@ const config = {
   hostEmail: (process.env.HOST_EMAIL || 'host@aptitude.local').trim().toLowerCase(),
   hostPassword: process.env.HOST_PASSWORD || 'ChangeMe123!',
   hostName: (process.env.HOST_NAME || 'Test Host').trim(),
-  defaultTestDurationMinutes: Number(process.env.DEFAULT_TEST_DURATION_MINUTES) || 60,
+  defaultTestDurationMinutes: Number(process.env.DEFAULT_TEST_DURATION_MINUTES) || 90,
   allowRetakes: String(process.env.ALLOW_RETAKES || 'false').toLowerCase() === 'true',
 };
 

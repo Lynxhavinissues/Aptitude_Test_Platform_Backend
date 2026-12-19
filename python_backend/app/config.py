@@ -23,7 +23,7 @@ class Settings:
     host_email: str = os.getenv("HOST_EMAIL", "host@aptitude.local").strip().lower()
     host_password: str = os.getenv("HOST_PASSWORD", "ChangeMe123!")
     host_name: str = os.getenv("HOST_NAME", "Test Host").strip()
-    default_test_duration_minutes: int = int(os.getenv("DEFAULT_TEST_DURATION_MINUTES", "60"))
+    default_test_duration_minutes: int = int(os.getenv("DEFAULT_TEST_DURATION_MINUTES", "90"))
     allow_retakes: bool = _to_bool(os.getenv("ALLOW_RETAKES", "false"))
 
     # Google Sheets integration for student initial setup info
