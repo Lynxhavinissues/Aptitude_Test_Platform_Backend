@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/
+*.db
+*.db-shm
+*.db-wal
+python_backend/credentials/
+__pycache__/
+*.pyc
+*.pyo

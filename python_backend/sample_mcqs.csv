@@ -1,0 +1,4 @@
+question_text,option_a,option_b,option_c,option_d,correct_option,category,difficulty,marks,is_active
+"What is the time complexity of binary search on a sorted array of size n?",O(n),O(log n),O(n log n),O(1),B,Programming,Easy,1,1
+"If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?",100 minutes,20 minutes,5 minutes,1 minute,C,Logical Reasoning,Easy,1,1
+"Which data structure follows the LIFO (Last In First Out) principle?",Queue,Linked List,Stack,Heap,C,Programming,Easy,1,1

@@ -1,0 +1,4 @@
+{
+  "python.analysis.extraPaths": ["./python_backend"],
+  "python.defaultInterpreterPath": "C:\\Users\\siva\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"
+}
